@@ -1,0 +1,89 @@
+@font-face {
+  font-family: 'Zaslia';
+  src: url('/fonts/Zaslia.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Wasted Vindey';
+  src: url('/fonts/Wasted-Vindey.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Behind The Nineties';
+  src: url('/fonts/Behind-The-Nineties-Rg.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Behind The Nineties';
+  src: url('/fonts/Behind-The-Nineties-Md.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Pantone botanical & earth palette */
+  --cocoa-creme: #896e5b;
+  --baked-apple: #b34646;
+  --burnt-brick: #a14d3a;
+  --rhubarb: #77202f;
+  --leaf-green: #9fb174;
+  --greenery: #88b04b;
+  --peridot: #819548;
+  --green-olive: #8d8b55;
+  --moss-371: #546223;
+  --rifle-green: #444c38;
+  --forest-350: #2c5234;
+  --pine-5467: #18332f;
+  --windsor-wine: #582b36;
+  --black-c: #2d2926;
+  --black-beauty: #26262a;
+
+  --bg: #221f1d;
+  --panel: #2d2926;
+  --border: #444c38;
+  --text: #f0ebe3;
+  --muted: #b2a596;
+  --ok: #9fb174;
+  --warn: #c4ba78;
+  --error: #df746c;
+  --error-bg: rgba(88, 43, 54, 0.55);
+  --accent: #88b04b;
+
+  --font-heading: 'Zaslia', Georgia, serif;
+  --font-body: 'Wasted Vindey', Georgia, serif;
+  --font-chart: 'Times New Roman', Times, serif;
+  --font-brief: 'Behind The Nineties', Georgia, serif;
+  --font-mono: ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+  font: 15px/1.45 var(--font-body);
+  color: var(--text);
+  background: var(--bg);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+}
